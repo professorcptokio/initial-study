@@ -1,0 +1,18 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/Core/">
+    <Project Path="src/Core/SharedKernel/SharedKernel.csproj" />
+  </Folder>
+  <Folder Name="/src/Modules/">
+    <Project Path="src/Modules/AI.Module/AI.Module.csproj" />
+    <Project Path="src/Modules/Aws.Module/Aws.Module.csproj" />
+    <Project Path="src/Modules/EventDriven.Module/EventDriven.Module.csproj" />
+    <Project Path="src/Modules/Redis.Module/Redis.Module.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Aws.Module.Tests/Aws.Module.Tests.csproj" />
+    <Project Path="tests/EventDriven.Module.Tests/EventDriven.Module.Tests.csproj" />
+    <Project Path="tests/Redis.Module.Tests/Redis.Module.Tests.csproj" />
+    <Project Path="tests/SharedKernel.Tests/SharedKernel.Tests.csproj" />
+  </Folder>
+</Solution>
